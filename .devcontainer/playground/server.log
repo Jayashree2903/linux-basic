@@ -1,0 +1,8 @@
+INFO server started
+INFO user alice logged in
+ERROR disk full
+INFO user bob logged in
+ERROR connection timeout
+INFO backup finished
+ERROR disk full
+INFO server stopped
